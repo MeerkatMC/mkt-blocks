@@ -1,0 +1,99 @@
+{
+	"format_version": "1.26.60",
+	"minecraft:block": {
+		"description": {
+			"identifier": "mkt:poplar_stripped_wood_slab",
+			"menu_category": {
+				"category": "construction",
+				"group": "minecraft:itemGroup.name.slab"
+			},
+			"traits": {
+				"minecraft:placement_direction": {
+					"enabled_states": ["minecraft:facing_direction"]
+				}
+			}
+		},
+		"components": {
+			"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
+			"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 8, 16] },
+
+			"minecraft:liquid_detection": {
+				"detection_rules": [
+					{ 
+						"can_contain_liquid": true,
+						"liquid_type": "water",
+						"on_liquid_touches": "blocking"
+					}
+				]
+			},
+			"minecraft:destructible_by_mining": {
+				"seconds_to_destroy": 0.7,
+				"item_specific_speeds": [
+					{
+						"item": { "tags": "q.all_tags('minecraft:is_axe', 'minecraft:wooden_tier')" },
+						"destroy_speed": 0.65
+					},
+					{
+						"item": { "tags": "q.all_tags('minecraft:is_axe', 'minecraft:stone_tier')" },
+						"destroy_speed": 0.6
+					},
+					{
+						"item": { "tags": "q.all_tags('minecraft:is_axe', 'minecraft:iron_tier')" },
+						"destroy_speed": 0.5
+					},
+					{
+						"item": { "tags": "q.all_tags('minecraft:is_axe', 'minecraft:golden_tier')" },
+						"destroy_speed": 0.6
+					},
+					{
+						"item": { "tags": "q.all_tags('minecraft:is_axe', 'minecraft:diamond_tier')" },
+						"destroy_speed": 0.38
+					},
+					{
+						"item": { "tags": "q.all_tags('minecraft:is_axe', 'minecraft:netherite_tier')" },
+						"destroy_speed": 0.31
+					}
+				]	
+			},
+			"minecraft:destructible_by_explosion": false,
+			"minecraft:flammable": {
+				"destroy_chance_modifier": 20,
+				"catch_chance_modifier": 5
+			},
+			"minecraft:geometry": "geometry.mkt.log_slab",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "poplar_stripped_log_slab",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:light_dampening": 0,
+			"minecraft:movable": { "movement_type": "push_pull" },
+			"minecraft:chest_obstruction": { "obstruction_rule": "never" },
+			"minecraft:sound": { "sound": "wood" },
+			"minecraft:map_color": "#5f4a2b"
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('minecraft:facing_direction') == 'up' || q.block_state('minecraft:facing_direction') == 'down' ",
+				"components": { "minecraft:transformation": { "rotation": [0, 0, 0] } }
+			},
+			{
+				"condition": "q.block_state('minecraft:facing_direction') == 'east' ",
+				"components": { "minecraft:transformation": { "rotation": [0, 0, 90] } }
+			},
+			{
+				"condition": "q.block_state('minecraft:facing_direction') == 'west' ",
+				"components": { "minecraft:transformation": { "rotation": [0, 0, 90], "translation": [-0.5, 0, 0] } }
+			},
+			{
+				"condition": "q.block_state('minecraft:facing_direction') == 'north' ",
+				"components": { "minecraft:transformation": { "rotation": [90, 0, 0] } }
+			},
+			{
+				"condition": "q.block_state('minecraft:facing_direction') == 'south' ",
+				"components": { "minecraft:transformation": { "rotation": [90, 0, 0], "translation": [0, 0, 0.5] } }
+			}
+		]
+	}
+}

@@ -2,9 +2,9 @@
 	"format_version": 2,
 	"header": {
 		"name": "More Slabs Addon Pack: Blocks BP",
-		"description": "More Slabs Addon Pack: Blocks (v1.2.2)",
-		"uuid": "02f94e12-6d7d-457a-88a6-4318e4ef146b",
-		"version": [1, 2, 2],
+		"description": "More Slabs Addon Pack: Blocks (v1.3.0)",
+		"uuid": "73aa2204-b227-4a93-8ae3-5256ca5d702f",
+		"version": [1, 3, 0],
 		"min_engine_version": [1, 21, 130]
 	},
 	"metadata": {
@@ -13,23 +13,23 @@
 	"modules": [
 		{
 			"description": "Behavior",
-			"version": [1, 2, 2],
-			"uuid": "7248604a-c69e-4df1-b84c-92f56cfcdf38",
+			"version": [1, 3, 0],
+			"uuid": "5ec2a9b8-4ab3-4114-bb0d-67f418692607",
 			"type": "data"
 		},
 		{
 			"description": "Script resources",
 			"language": "javascript",
 			"type": "script",
-			"uuid": "43f12895-27c2-4338-87d1-873dc77a5070",
-			"version": [1, 2, 2],
+			"uuid": "69daf504-3ef5-467e-a9e8-c23d8ed176bd",
+			"version": [1, 3, 0],
 			"entry": "scripts/main.js"
 		}
 	],
 	"dependencies": [
 		{
-			"uuid": "c23bafd5-4367-44b6-8c1f-dd24079644e3",
-			"version": [1, 2, 2]
+			"uuid": "382fc63c-d5a6-46b7-860e-1b60fa64ad62",
+			"version": [1, 3, 0]
 		},
 		{
 			"module_name": "@minecraft/server",

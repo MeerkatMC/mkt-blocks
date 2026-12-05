@@ -7,9 +7,6 @@
 		"crafting_counter": {
 			"textures": "textures/blocks/mkt/crafting_counter.png"
 		},
-		"smooth_calcite": {
-			"textures": "textures/blocks/mkt/smooth_calcite.png"
-		},
 		"stone_pillar": {
 			"textures": "textures/blocks/mkt/stone_pillar.png"
 		},
@@ -163,11 +160,11 @@
 		"pale_oak_log_slab_side": {
 			"textures": "textures/blocks/pale_oak_log_side"
 		},
-		"jungle_log_slab_top": {
-			"textures": "textures/blocks/log_jungle_top"
+		"poplar_log_slab_top": {
+			"textures": "textures/blocks/poplar_log_top"
 		},
-		"jungle_log_slab_side": {
-			"textures": "textures/blocks/log_jungle"
+		"poplar_log_slab_side": {
+			"textures": "textures/blocks/poplar_log_side"
 		},
 		"mangrove_log_slab_top": {
 			"textures": "textures/blocks/mangrove_log_top"
@@ -216,6 +213,18 @@
 		},
 		"pale_oak_stripped_log_slab": {
 			"textures": "textures/blocks/stripped_pale_oak_log_side"
+		},
+		"poplar_stripped_log_slab_top": {
+			"textures": "textures/blocks/stripped_poplar_log_top"
+		},
+		"poplar_stripped_log_slab": {
+			"textures": "textures/blocks/stripped_poplar_log_side"
+		},
+		"jungle_log_slab_top": {
+			"textures": "textures/blocks/log_jungle_top"
+		},
+		"jungle_log_slab_side": {
+			"textures": "textures/blocks/log_jungle"
 		},
 		"jungle_stripped_log_slab_top": {
 			"textures": "textures/blocks/stripped_jungle_log_top"

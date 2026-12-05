@@ -1,5 +1,5 @@
 {
-	"format_version": "1.21.130",
+	"format_version": "1.26.60",
 	"minecraft:block": {
 		"description": {
 			"identifier": "mkt:stone_pillar",
@@ -13,8 +13,8 @@
 			}
 		},
 		"components": {
-			"minecraft:collision_box": true,
-			"minecraft:selection_box": true,
+			"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 16, 16] } ],
+			"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 16, 16] },
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 1.0,
 				"item_specific_speeds": [
@@ -55,6 +55,9 @@
 				}
 			},
 			"minecraft:light_dampening": 5,
+			"minecraft:movable": { "movement_type": "push_pull" },
+			"minecraft:chest_obstruction": { "obstruction_rule": "always" },
+			"minecraft:sound": { "sound": "stone" },
 			"minecraft:map_color": "#7d7d7d"
 		},
 		"permutations": [

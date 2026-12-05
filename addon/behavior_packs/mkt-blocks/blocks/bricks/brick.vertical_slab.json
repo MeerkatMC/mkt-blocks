@@ -1,5 +1,5 @@
 {
-	"format_version": "1.21.130",
+	"format_version": "1.26.60",
 	"minecraft:block": {
 		"description": {
 			"identifier": "mkt:vertical_brick_slab",
@@ -14,10 +14,7 @@
 			}
 		},
 		"components": {
-			"minecraft:collision_box": {
-				"origin": [-8, 0, 0],
-				"size": [16, 16, 8]
-			},
+			"minecraft:collision_box": [ { "origin": [-8, 0, 0], "size": [16, 16, 8] } ],
 			"minecraft:selection_box": {
 				"origin": [-8, 0, 0],
 				"size": [16, 16, 8]
@@ -70,8 +67,11 @@
 					"render_method": "opaque"
 				}
 			},
+			"minecraft:movable": { "movement_type": "push_pull" },
+			"minecraft:chest_obstruction": { "obstruction_rule": "never" },
+			"minecraft:sound": { "sound": "stone" },
 			"minecraft:light_dampening": 0,
-			"minecraft:map_color": "#ff0000"
+			"minecraft:map_color": "#BFBFBF"
 		},
 		"permutations": [
 			{
