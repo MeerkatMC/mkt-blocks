@@ -1,5 +1,3 @@
-console.log("[mkt-blocks] Addon loaded");
-
 import {
     Block,
     BlockComponentPlayerBreakEvent,
