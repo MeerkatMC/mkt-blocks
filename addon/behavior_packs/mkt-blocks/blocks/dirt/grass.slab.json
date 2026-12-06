@@ -17,11 +17,11 @@
 			}
 	  	},
 	  	"components": {
-			"mkt:slab_combine": {
+			"mkt:slab": {
 				"item" : "mkt:grass_slab",
 				"sound": "grass"
 			},
-			"minecraft:loot": "loot_tables/blocks/grass.slab.loot.json",
+			"minecraft:loot": "loot_tables/blocks/dirt/grass.slab.loot.json",
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 0.7,
 				"item_specific_speeds": [

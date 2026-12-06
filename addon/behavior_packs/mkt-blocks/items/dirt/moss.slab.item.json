@@ -13,7 +13,7 @@
         "block": "mkt:moss_slab",
         "replace_block_item": true
       },
-      "mkt:slab_combine": {
+      "mkt:slab": {
         "item" : "mkt:moss_slab",
 				"sound": "moss_block"
       }

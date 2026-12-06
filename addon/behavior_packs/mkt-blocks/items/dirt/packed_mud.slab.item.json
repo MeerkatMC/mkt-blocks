@@ -13,7 +13,7 @@
         "block": "mkt:packed_mud_slab",
         "replace_block_item": true
       },
-      "mkt:slab_combine": {
+      "mkt:slab": {
         "item" : "mkt:packed_mud_slab",
 				"sound": "packed_mud"
       }

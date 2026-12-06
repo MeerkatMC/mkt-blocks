@@ -17,11 +17,11 @@
 			}
 	  	},
 	  	"components": {
-			"mkt:slab_combine": {
+			"mkt:slab": {
 				"item" : "mkt:dirt_slab",
 				"sound": "dirt_with_roots"
 			},
-			"minecraft:loot": "loot_tables/blocks/dirt.slab.loot.json",
+			"minecraft:loot": "loot_tables/blocks/dirt/dirt.slab.loot.json",
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 0.7,
 				"item_specific_speeds": [

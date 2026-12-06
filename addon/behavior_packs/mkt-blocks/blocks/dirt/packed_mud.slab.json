@@ -17,11 +17,11 @@
 			}
 	  	},
 	  	"components": {
-			"mkt:slab_combine": {
+			"mkt:slab": {
 				"item" : "mkt:packed_mud_slab",
 				"sound": "packed_mud"
 			},
-			"minecraft:loot": "loot_tables/blocks/packed_mud.slab.loot.json",
+			"minecraft:loot": "loot_tables/blocks/dirt/packed_mud.slab.loot.json",
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 0.7,
 				"item_specific_speeds": [

@@ -8,83 +8,99 @@
 				"group": "minecraft:itemGroup.name.slab"
 		},
 		"traits": {
-		  "minecraft:placement_position": {
-			"enabled_states": ["minecraft:vertical_half"]
-		  }
+			"minecraft:placement_position": {
+				"enabled_states": ["minecraft:vertical_half"]
+		  	}
+		},
+		"states": {
+			"mkt:double_slab": [false, true]
 		}
-	  },
-	  "components": {
+	},
+	"components": {
+		"mkt:slab": {
+			"item" : "mkt:gravel_slab",
+			"sound": "gravel"
+		},
+		"minecraft:loot": "loot_tables/blocks/gravel/gravel.slab.loot.json",
 		"minecraft:destructible_by_mining": {
-				"seconds_to_destroy": 0.7,
-				"item_specific_speeds": [
-					{
-						"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:wooden_tier')" },
-						"destroy_speed": 0.65
-					},
-					{
-						"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:stone_tier')" },
-						"destroy_speed": 0.6
-					},
-					{
-						"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:iron_tier')" },
-						"destroy_speed": 0.5
-					},
-					{
-						"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:golden_tier')" },
-						"destroy_speed": 0.6
-					},
-					{
-						"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:diamond_tier')" },
-						"destroy_speed": 0.38
-					},
-					{
-						"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:netherite_tier')" },
-						"destroy_speed": 0.31
-					}
-				]	
-			},
-			"minecraft:liquid_detection": {
-				"detection_rules": [
-					{ 
-						"can_contain_liquid": true,
-						"liquid_type": "water",
-						"on_liquid_touches": "blocking"
-					}
-				]
+			"seconds_to_destroy": 0.7,
+			"item_specific_speeds": [
+				{
+					"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:wooden_tier')" },
+					"destroy_speed": 0.65
+				},
+				{
+					"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:stone_tier')" },
+					"destroy_speed": 0.6
+				},
+				{
+					"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:iron_tier')" },
+					"destroy_speed": 0.5
+				},
+				{
+					"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:golden_tier')" },
+					"destroy_speed": 0.6
+				},
+				{
+					"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:diamond_tier')" },
+					"destroy_speed": 0.38
+				},
+				{
+					"item": { "tags": "q.all_tags('minecraft:is_shovel', 'minecraft:netherite_tier')" },
+					"destroy_speed": 0.31
+				}
+			]	
 		},
+		"minecraft:liquid_detection": { "detection_rules": [ {  "can_contain_liquid": true, "liquid_type": "water", "on_liquid_touches": "blocking" } ] },
 		"minecraft:destructible_by_explosion": false,
-			"minecraft:map_color": "#000000",
-			"minecraft:light_dampening": 0,
-			"minecraft:movable": { "movement_type": "push_pull" },
-			"minecraft:chest_obstruction": { "obstruction_rule": "never" },
-			"minecraft:sound": { "sound": "gravel" },
+		"minecraft:map_color": "#000000",
+		"minecraft:light_dampening": 0,
+		"minecraft:movable": { "movement_type": "push_pull" },
+		"minecraft:chest_obstruction": { "obstruction_rule": "never" },
+		"minecraft:sound": { "sound": "gravel" },
 		"minecraft:geometry": {
-		  "identifier": "geometry.mkt.slab",
-		  "bone_visibility": {
-			"bottom_slab": "q.block_state('minecraft:vertical_half') == 'bottom'",
-			"top_slab": "q.block_state('minecraft:vertical_half') == 'top'"
-		  }
+		  	"identifier": "geometry.mkt.slab",
+			"culling": "mkt:slab_culling_lower",
+			"bone_visibility": {
+				"bottom_slab": "q.block_state('minecraft:vertical_half') == 'bottom'",
+				"top_slab": "q.block_state('minecraft:vertical_half') == 'top'"
+		  	}
 		},
+			"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
+			"minecraft:selection_box": {  "origin": [-8, 0, -8], "size": [16, 8, 16] },
 		"minecraft:material_instances": {
 		  "*": { "texture": "gravel_slab", "render_method": "opaque", "isotropic": true }
 		}
 	  },
 	  "permutations": [
 		{
-		  "condition": "q.block_state('minecraft:vertical_half') == 'bottom'",
-		  "components": {
-					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
-					"minecraft:selection_box": {  "origin": [-8, 0, -8], "size": [16, 8, 16] }
-		  }
-		},
-		{
-		  "condition": "q.block_state('minecraft:vertical_half') == 'top'",
-		  "components": {
+			"condition": "q.block_state('mkt:double_slab')",
+		  	"components": {
+					"minecraft:geometry": "minecraft:geometry.full_block",
+					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 16, 16] } ],
+					"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 16, 16] },
+					"minecraft:redstone_conductivity": { "redstone_conductor": true },
+					"minecraft:light_dampening": 15,
+					"minecraft:liquid_detection": {
+						"detection_rules": [ { "liquid_type": "water", "can_contain_liquid": false, "on_liquid_touches": "blocking" } ]
+					}
+		  		}
+			},
+			{
+		  		"condition": "q.block_state('minecraft:vertical_half') == 'top' && !q.block_state('mkt:double_slab')",
+		  		"components": {
+					"minecraft:geometry": {
+						"identifier": "geometry.mkt.slab",
+						"culling": "mkt:slab_culling_upper",
+						"bone_visibility": {
+							"bottom_slab": false,
+							"top_slab": true
+						}
+					},
 					"minecraft:collision_box": [ { "origin": [-8, 8, -8], "size": [16, 8, 16] } ],
 					"minecraft:selection_box": { "origin": [-8, 8, -8], "size": [16, 8, 16] }
-		  }
-		}
-	  ]
+		  		}
+			}
+	  	]
 	}
-  }
-  
+}

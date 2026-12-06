@@ -13,7 +13,7 @@
         "block": "mkt:dirt_slab",
         "replace_block_item": true
       },
-      "mkt:slab_combine": {
+      "mkt:slab": {
         "item" : "mkt:dirt_slab",
 				"sound": "dirt_with_roots"
       }

@@ -13,7 +13,7 @@
         "block": "mkt:muddy_mangrove_roots_slab",
         "replace_block_item": true
       },
-      "mkt:slab_combine": {
+      "mkt:slab": {
         "item" : "mkt:muddy_mangrove_roots_slab",
 				"sound": "dirt_with_roots"
       }
