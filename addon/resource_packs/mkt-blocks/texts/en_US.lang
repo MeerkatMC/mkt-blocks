@@ -27,55 +27,16 @@ tile.mkt:dripstone_slab.name=Dripstone Slab
 item.mkt:dripstone_slab=Dripstone Slab
 tile.mkt:gravel_slab.name=Gravel Slab
 item.mkt:gravel_slab=Gravel Slab
-
-tile.mkt:acacia_log_slab.name=Acacia Log Slab
-item.mkt:acacia_log_slab=Acacia Log Slab
-tile.mkt:acacia_stripped_log_slab.name=Acacia Stripped Log Slab
-item.mkt:acacia_stripped_log_slab=Acacia Stripped Log Slab
-
-tile.mkt:acacia_stripped_wood_slab.name=Acacia Stripped Wood Slab
-
-tile.mkt:acacia_wood_slab.name=Acacia Wood Slab
-
-tile.mkt:birch_log_slab.name=Birch Half Log
-tile.mkt:cherry_log_slab.name=Cherry Half Log
-tile.mkt:darkoak_log_slab.name=Dark Oak Half Log
-tile.mkt:pale_oak_log_slab.name=Pale Oak Half Log
-tile.mkt:poplar_log_slab.name=Poplar Half Log
-tile.mkt:jungle_log_slab.name=Jungle Half Log
-tile.mkt:mangrove_log_slab.name=Mangrove Half Log
-tile.mkt:oak_log_slab.name=Oak Half Log
-tile.mkt:spruce_log_slab.name=Spruce Half Log
-
-tile.mkt:birch_stripped_log_slab.name=Birch Stripped Half Log
-tile.mkt:cherry_stripped_log_slab.name=Cherry Stripped Half Log
-tile.mkt:darkoak_stripped_log_slab.name=Dark Oak Stripped Half Log
-tile.mkt:pale_oak_stripped_log_slab.name=Pale Oak Stripped Half Log
-tile.mkt:poplar_stripped_log_slab.name=Poplar Stripped Half Log
-tile.mkt:jungle_stripped_log_slab.name=Jungle Stripped Half Log
-tile.mkt:mangrove_stripped_log_slab.name=Mangrove Stripped Half Log
-tile.mkt:oak_stripped_log_slab.name=Oak Stripped Half Log
-tile.mkt:spruce_stripped_log_slab.name=Spruce Stripped Half Log
-tile.mkt:birch_stripped_wood_slab.name=Birch Stripped Wood Half Log
-tile.mkt:cherry_stripped_wood_slab.name=Cherry Stripped Wood Half Log
-tile.mkt:darkoak_stripped_wood_slab.name=Dark Oak Stripped Wood Half Log
-tile.mkt:pale_oak_stripped_wood_slab.name=Pale Oak Stripped Wood Half Log
-tile.mkt:poplar_stripped_wood_slab.name=Poplar Stripped Wood Half Log
-tile.mkt:jungle_stripped_wood_slab.name=Jungle Stripped Wood Half Log
-tile.mkt:mangrove_stripped_wood_slab.name=Mangrove Stripped Wood Half Log
-tile.mkt:oak_stripped_wood_slab.name=Oak Stripped Wood Half Log
-tile.mkt:spruce_stripped_wood_slab.name=Spruce Stripped Wood Half Log
-
-tile.mkt:birch_wood_slab.name=Birch Wood Half Log
-tile.mkt:cherry_wood_slab.name=Cherry Wood Half Log
-tile.mkt:darkoak_wood_slab.name=Dark Oak Wood Half Log
-tile.mkt:pale_oak_wood_slab.name=Pale Oak Wood Half Log
-tile.mkt:poplar_wood_slab.name=Poplar Wood Half Log
-tile.mkt:jungle_wood_slab.name=Jungle Wood Half Log
-tile.mkt:mangrove_wood_slab.name=Mangrove Wood Half Log
-tile.mkt:oak_wood_slab.name=Oak Wood Half Log
-tile.mkt:spruce_wood_slab.name=Spruce Wood Half Log
-
+tile.mkt:sand_slab.name=Sand Slab
+item.mkt:sand_slab=Sand Slab
+tile.mkt:red_sand_slab.name=Red Sand Slab
+item.mkt:red_sand_slab=Red Sand Slab
+tile.mkt:basalt_slab.name=Basalt Slab
+item.mkt:basalt_slab=Basalt Slab
+tile.mkt:basalt_polished_slab.name=Polished Basalt Slab
+item.mkt:basalt_polished_slab=Polished Basalt Slab
+tile.mkt:basalt_smooth_slab.name=Smooth Basalt Slab
+item.mkt:basalt_smooth_slab=Smooth Basalt Slab
 tile.mkt:terracotta_slab.name=Terracotta Slab
 item.mkt:terracotta_slab=Terracotta Slab
 tile.mkt:terracotta_slab_black.name=Terracotta Slab Black
@@ -110,6 +71,78 @@ tile.mkt:terracotta_slab_white.name=Terracotta Slab White
 item.mkt:terracotta_slab_white=Terracotta Slab White
 tile.mkt:terracotta_slab_yellow.name=Terracotta Slab Yellow
 item.mkt:terracotta_slab_yellow=Terracotta Slab Yellow
+tile.mkt:acacia_log_slab.name=Acacia Log Slab
+item.mkt:acacia_log_slab=Acacia Log Slab
+tile.mkt:acacia_log_vertical_slab.name=Acacia Log Slab
+item.mkt:acacia_log_vertical_slab=Acacia Log Slab
+tile.mkt:acacia_stripped_log_slab.name=Acacia Stripped Log Slab
+item.mkt:acacia_stripped_log_slab=Acacia Stripped Log Slab
+tile.mkt:acacia_stripped_log_vertical_slab.name=Acacia Stripped Log Slab
+item.mkt:acacia_stripped_log_vertical_slab=Acacia Stripped Log Slab
+tile.mkt:acacia_stripped_wood_slab.name=Acacia Stripped Wood Slab
+item.mkt:acacia_stripped_wood_slab=Acacia Stripped Wood Slab
+tile.mkt:acacia_stripped_wood_vertical_slab.name=Acacia Stripped Wood Slab
+item.mkt:acacia_stripped_wood_vertical_slab=Acacia Stripped Wood Slab
+tile.mkt:acacia_wood_slab.name=Acacia Wood Slab
+item.mkt:acacia_wood_slab=Acacia Wood Slab
+tile.mkt:acacia_wood_vertical_slab.name=Acacia Wood Slab
+item.mkt:acacia_wood_vertical_slab=Acacia Wood Slab
+tile.mkt:birch_log_slab.name=Birch Log Slab
+item.mkt:birch_log_slab=Birch Log Slab
+tile.mkt:birch_log_vertical_slab.name=Birch Log Vertical Slab
+item.mkt:birch_log_vertical_slab=Birch Log Vertical Slab
+tile.mkt:birch_stripped_log_slab.name=Birch Stripped Log Slab
+item.mkt:birch_stripped_log_slab=Birch Stripped Log Slab
+tile.mkt:birch_stripped_log_vertical_slab.name=Birch Stripped Log Vertical Slab
+item.mkt:birch_stripped_log_vertical_slab=Birch Stripped Log Vertical Slab
+tile.mkt:birch_stripped_wood_slab.name=Birch Stripped Wood Slab
+item.mkt:birch_stripped_wood_slab=Birch Stripped Wood Slab
+tile.mkt:birch_stripped_wood_vertical_slab.name=Birch Stripped Wood Vertical Slab
+item.mkt:birch_stripped_wood_vertical_slab=Birch Stripped Wood Vertical Slab
+tile.mkt:birch_wood_slab.name=Birch Wood Slab
+item.mkt:birch_wood_slab=Birch Wood Slab
+tile.mkt:birch_wood_vertical_slab.name=Birch Wood Vertical Slab
+item.mkt:birch_wood_vertical_slab=Birch Wood Vertical Slab
+
+tile.mkt:cherry_log_slab.name=Cherry Half Log
+tile.mkt:cherry_stripped_log_slab.name=Cherry Stripped Half Log
+tile.mkt:cherry_stripped_wood_slab.name=Cherry Stripped Wood Half Log
+tile.mkt:cherry_wood_slab.name=Cherry Wood Half Log
+
+tile.mkt:darkoak_log_slab.name=Dark Oak Half Log
+tile.mkt:darkoak_stripped_log_slab.name=Dark Oak Stripped Half Log
+tile.mkt:darkoak_stripped_wood_slab.name=Dark Oak Stripped Wood Half Log
+tile.mkt:darkoak_wood_slab.name=Dark Oak Wood Half Log
+
+tile.mkt:pale_oak_log_slab.name=Pale Oak Half Log
+tile.mkt:pale_oak_stripped_log_slab.name=Pale Oak Stripped Half Log
+tile.mkt:pale_oak_stripped_wood_slab.name=Pale Oak Stripped Wood Half Log
+tile.mkt:pale_oak_wood_slab.name=Pale Oak Wood Half Log
+
+tile.mkt:poplar_log_slab.name=Poplar Half Log
+tile.mkt:poplar_stripped_log_slab.name=Poplar Stripped Half Log
+tile.mkt:poplar_stripped_wood_slab.name=Poplar Stripped Wood Half Log
+tile.mkt:poplar_wood_slab.name=Poplar Wood Half Log
+
+tile.mkt:jungle_log_slab.name=Jungle Half Log
+tile.mkt:jungle_stripped_log_slab.name=Jungle Stripped Half Log
+tile.mkt:jungle_stripped_wood_slab.name=Jungle Stripped Wood Half Log
+tile.mkt:jungle_wood_slab.name=Jungle Wood Half Log
+
+tile.mkt:mangrove_log_slab.name=Mangrove Half Log
+tile.mkt:mangrove_stripped_log_slab.name=Mangrove Stripped Half Log
+tile.mkt:mangrove_stripped_wood_slab.name=Mangrove Stripped Wood Half Log
+tile.mkt:mangrove_wood_slab.name=Mangrove Wood Half Log
+
+tile.mkt:oak_log_slab.name=Oak Half Log
+tile.mkt:oak_stripped_log_slab.name=Oak Stripped Half Log
+tile.mkt:oak_stripped_wood_slab.name=Oak Stripped Wood Half Log
+tile.mkt:oak_wood_slab.name=Oak Wood Half Log
+
+tile.mkt:spruce_log_slab.name=Spruce Half Log
+tile.mkt:spruce_stripped_log_slab.name=Spruce Stripped Half Log
+tile.mkt:spruce_stripped_wood_slab.name=Spruce Stripped Wood Half Log
+tile.mkt:spruce_wood_slab.name=Spruce Wood Half Log
 
 tile.mkt:vertical_brick_slab.name=Brick Vertical Slab
 tile.mkt:vertical_calcite_slab.name=Calcite Vertical Slab
@@ -136,18 +169,8 @@ tile.mkt:vertical_deepslate_polished_slab.name=Polished Deepslate Vertical Slab
 tile.mkt:vertical_deepslate_tiles_slab.name=Deepslate Tiled Vertical Slab
 tile.mkt:vertical_deepslate_brick_slab.name=Deepslate Brick Vertical Slab
 tile.mkt:vertical_tuff_slab.name=Tuff Vertical Slab
-tile.mkt:sand_slab.name=Sand Slab
-item.mkt:sand_slab=Sand Slab
-tile.mkt:red_sand_slab.name=Red Sand Slab
-item.mkt:red_sand_slab=Red Sand Slab
-tile.mkt:basalt_slab.name=Basalt Slab
-item.mkt:basalt_slab=Basalt Slab
 tile.mkt:basalt_vertical_slab.name=Basalt Vertical Slab
-tile.mkt:basalt_polished_slab.name=Polished Basalt Slab
-item.mkt:basalt_polished_slab=Polished Basalt Slab
 tile.mkt:basalt_polished_vertical_slab.name=Polished Basalt Vertical Slab
-tile.mkt:basalt_smooth_slab.name=Smooth Basalt Slab
-item.mkt:basalt_smooth_slab=Smooth Basalt Slab
 tile.mkt:basalt_smooth_vertical_slab.name=Smooth Basalt Vertical Slab
 
 tile.mkt:concrete_black_vertical_slab.name=Concrete Vertical Slab Black
