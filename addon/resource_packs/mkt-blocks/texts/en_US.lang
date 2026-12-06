@@ -1,6 +1,5 @@
 tile.mkt:crafting_counter.name=Crafting Counter
 tile.mkt:stone_pillar.name=Stone Pillar
-
 tile.mkt:dirt_coarse_slab.name=Coarse Dirt Slab
 item.mkt:dirt_coarse_slab=Coarse Dirt Slab
 tile.mkt:podzol_slab.name=Podzol Slab
@@ -103,11 +102,22 @@ tile.mkt:birch_wood_slab.name=Birch Wood Slab
 item.mkt:birch_wood_slab=Birch Wood Slab
 tile.mkt:birch_wood_vertical_slab.name=Birch Wood Vertical Slab
 item.mkt:birch_wood_vertical_slab=Birch Wood Vertical Slab
-
-tile.mkt:cherry_log_slab.name=Cherry Half Log
-tile.mkt:cherry_stripped_log_slab.name=Cherry Stripped Half Log
-tile.mkt:cherry_stripped_wood_slab.name=Cherry Stripped Wood Half Log
-tile.mkt:cherry_wood_slab.name=Cherry Wood Half Log
+tile.mkt:cherry_log_slab.name=Cherry Log Slab
+item.mkt:cherry_log_slab=Cherry Log Slab
+tile.mkt:cherry_log_vertical_slab.name=Cherry Log Vertical Slab
+item.mkt:cherry_log_vertical_slab=Cherry Log Vertical Slab
+tile.mkt:cherry_stripped_log_slab.name=Cherry Stripped Log Slab
+item.mkt:cherry_stripped_log_slab=Cherry Stripped Log Slab
+tile.mkt:cherry_stripped_log_vertical_slab.name=Cherry Stripped Log Vertical Slab
+item.mkt:cherry_stripped_log_vertical_slab=Cherry Stripped Log Vertical Slab
+tile.mkt:cherry_stripped_wood_slab.name=Cherry Stripped Wood Slab
+item.mkt:cherry_stripped_wood_slab=Cherry Stripped Wood Slab
+tile.mkt:cherry_stripped_wood_vertical_slab.name=Cherry Stripped Wood Vertical Slab
+item.mkt:cherry_stripped_wood_vertical_slab=Cherry Stripped Wood Vertical Slab
+tile.mkt:cherry_wood_slab.name=Cherry Wood Slab
+item.mkt:cherry_wood_slab=Cherry Wood Slab
+tile.mkt:cherry_wood_vertical_slab.name=Cherry Wood Vertical Slab
+item.mkt:cherry_wood_vertical_slab=Cherry Wood Vertical Slab
 
 tile.mkt:darkoak_log_slab.name=Dark Oak Half Log
 tile.mkt:darkoak_stripped_log_slab.name=Dark Oak Stripped Half Log
