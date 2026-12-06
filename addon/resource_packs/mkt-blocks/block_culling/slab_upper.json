@@ -1,0 +1,30 @@
+{
+  "format_version": "1.21.80",
+  "minecraft:block_culling_rules": {
+    "description": {
+      "identifier": "mkt:slab_culling_upper"
+    },
+    "rules": [
+      {
+        "geometry_part": { "bone": "top_slab", "cube": 0, "face": "up" },
+        "direction": "up"
+      },
+      {
+        "geometry_part": { "bone": "top_slab", "cube": 0, "face": "north" },
+        "direction": "north"
+      },
+      {
+        "geometry_part": { "bone": "top_slab", "cube": 0, "face": "south" },
+        "direction": "south"
+      },
+      {
+        "geometry_part": { "bone": "top_slab", "cube": 0, "face": "east" },
+        "direction": "east"
+      },
+      {
+        "geometry_part": { "bone": "top_slab", "cube": 0, "face": "west" },
+        "direction": "west"
+      }
+    ]
+  }
+}

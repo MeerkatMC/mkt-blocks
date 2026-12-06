@@ -11,9 +11,17 @@
 		  		"minecraft:placement_position": {
 					"enabled_states": ["minecraft:vertical_half"]
 		  		}
+			},
+			"states": {
+				"mkt:double_slab": [false, true]
 			}
 	  	},
 	  	"components": {
+			"mkt:slab_combine": {
+				"item" : "mkt:mud_slab",
+				"sound": "mud"
+			},
+			"minecraft:loot": "loot_tables/blocks/dirt.slab.loot.json",
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 0.7,
 				"item_specific_speeds": [
@@ -52,6 +60,7 @@
 					}
 				]
 			},
+			"minecraft:redstone_conductivity": { "redstone_conductor": false },
 			"minecraft:destructible_by_explosion": false,
 			"minecraft:map_color": "#A52A2A",
 			"minecraft:light_dampening": 0,
@@ -60,26 +69,43 @@
 			"minecraft:sound": { "sound": "mud" },
 			"minecraft:geometry": {
 		  		"identifier": "geometry.mkt.slab",
+				"culling": "mkt:slab_culling_lower",
 		  		"bone_visibility": {
 					"bottom_slab": "q.block_state('minecraft:vertical_half') == 'bottom'",
 					"top_slab": "q.block_state('minecraft:vertical_half') == 'top'"
 		  		}
 			},
+			"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
+			"minecraft:selection_box": {  "origin": [-8, 0, -8], "size": [16, 8, 16] },
 			"minecraft:material_instances": {
 		  		"*": { "texture": "mud_slab", "render_method": "opaque", "isotropic": true }
 			}
 	  	},
 	  	"permutations": [
 			{
-		  		"condition": "q.block_state('minecraft:vertical_half') == 'bottom'",
+				"condition": "q.block_state('mkt:double_slab')",
 		  		"components": {
-					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
-					"minecraft:selection_box": {  "origin": [-8, 0, -8], "size": [16, 8, 16] }
+					"minecraft:geometry": "minecraft:geometry.full_block",
+					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 16, 16] } ],
+					"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 16, 16] },
+					"minecraft:redstone_conductivity": { "redstone_conductor": true },
+					"minecraft:light_dampening": 15,
+					"minecraft:liquid_detection": {
+						"detection_rules": [ { "liquid_type": "water", "can_contain_liquid": false, "on_liquid_touches": "blocking" } ]
+					}
 		  		}
 			},
 			{
-		  		"condition": "q.block_state('minecraft:vertical_half') == 'top'",
+		  		"condition": "q.block_state('minecraft:vertical_half') == 'top' && !q.block_state('mkt:double_slab')",
 		  		"components": {
+					"minecraft:geometry": {
+						"identifier": "geometry.mkt.slab",
+						"culling": "mkt:slab_culling_upper",
+						"bone_visibility": {
+							"bottom_slab": false,
+							"top_slab": true
+						}
+					},
 					"minecraft:collision_box": [ { "origin": [-8, 8, -8], "size": [16, 8, 16] } ],
 					"minecraft:selection_box": { "origin": [-8, 8, -8], "size": [16, 8, 16] }
 		  		}

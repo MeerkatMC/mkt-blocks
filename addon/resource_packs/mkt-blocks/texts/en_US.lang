@@ -1,10 +1,24 @@
 tile.mkt:crafting_counter.name=Crafting Counter
-tile.mkt:dirt_slab.name=Dirt Slab
-tile.mkt:rooted_dirt_slab.name=Rooted Dirt Slab
+
+tile.mkt:dirt_coarse_slab.name=Coarse Dirt Slab
+item.mkt:dirt_coarse_slab=Coarse Dirt Slab
 tile.mkt:podzol_slab.name=Podzol Slab
+item.mkt:podzol_slab=Podzol Slab
+tile.mkt:rooted_dirt_slab.name=Rooted Dirt Slab
+item.mkt:rooted_dirt_slab=Rooted Dirt Slab
+tile.mkt:dirt_slab.name=Dirt Slab
+item.mkt:dirt_slab=Dirt Slab
+tile.mkt:grass_slab.name=Grass Slab
+item.mkt:grass_slab=Grass Slab
 tile.mkt:moss_slab.name=Moss Slab
+item.mkt:moss_slab=Moss Slab
 tile.mkt:mud_slab.name=Mud Slab
+item.mkt:mud_slab=Mud Slab
+tile.mkt:muddy_mangrove_roots_slab.name=Muddy Mangrove Roots Slab
+item.mkt:muddy_mangrove_roots_slab=Muddy Mangrove Roots Slab
 tile.mkt:packed_mud_slab.name=Packed Mud Slab
+item.mkt:packed_mud_slab=Packed Mud Slab
+
 tile.mkt:dripstone_slab.name=Dripstone Slab
 tile.mkt:acacia_log_slab.name=Acacia Half Log
 tile.mkt:birch_log_slab.name=Birch Half Log
@@ -98,11 +112,10 @@ tile.mkt:basalt_smooth_slab.name=Smooth Basalt Slab
 tile.mkt:basalt_smooth_vertical_slab.name=Smooth Basalt Vertical Slab
 tile.mkt:soul_sand_slab.name=Soul Sand Slab
 tile.mkt:soul_soil_slab.name=Soul Soil Slab
-tile.mkt:muddy_mangrove_roots_slab.name=Muddy Mangrove Roots Slab
-tile.mkt:dirt_coarse_slab.name=Coarse Dirt Slab
+
 tile.mkt:stone_pillar.name=Stone Pillar
 tile.mkt:gravel_slab.name=Gravel Slab
-tile.mkt:grass_slab.name=Grass Slab
+
 tile.mkt:concrete_black_vertical_slab.name=Concrete Vertical Slab Black
 tile.mkt:concrete_blue_vertical_slab.name=Concrete Vertical Slab Blue
 tile.mkt:concrete_brown_vertical_slab.name=Concrete Vertical Slab Brown

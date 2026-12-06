@@ -1,0 +1,7 @@
+{
+  "format_version": "1.21.110",
+  "minecraft:voxel_shape": {
+    "description": { "identifier": "mkt:slab" },
+    "shape": { "boxes": [ { "min": [0, 0, 0], "max": [16, 8, 16] } ] }
+  }
+}

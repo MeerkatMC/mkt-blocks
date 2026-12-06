@@ -1,0 +1,22 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mkt:muddy_mangrove_roots_slab",
+        "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 64,
+      "minecraft:block_placer": {
+        "block": "mkt:muddy_mangrove_roots_slab",
+        "replace_block_item": true
+      },
+      "mkt:slab_combine": {
+        "item" : "mkt:muddy_mangrove_roots_slab",
+				"sound": "dirt_with_roots"
+      }
+    }
+  }
+}
