@@ -11,9 +11,17 @@
 		  		"minecraft:placement_position": {
 					"enabled_states": ["minecraft:vertical_half"]
 		  		}
+			},
+			"states": {
+				"mkt:double_slab": [false, true]
 			}
 	  	},
 	  	"components": {
+			"mkt:slab": {
+				"item" : "mkt:terracotta_slab_brown",
+				"sound": "concrete"
+			},
+			"minecraft:loot": "loot_tables/blocks/terracotta/terracotta_brown.slab.loot.json",
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 1.0,
 				"item_specific_speeds": [
@@ -60,26 +68,43 @@
 			"minecraft:sound": { "sound": "concrete" },
 			"minecraft:geometry": {
 		  		"identifier": "geometry.mkt.slab",
+				"culling": "mkt:slab_culling_lower",
 		  		"bone_visibility": {
 					"bottom_slab": "q.block_state('minecraft:vertical_half') == 'bottom'",
 					"top_slab": "q.block_state('minecraft:vertical_half') == 'top'"
 		  		}
 			},
+			"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
+			"minecraft:selection_box": {  "origin": [-8, 0, -8], "size": [16, 8, 16] },
 			"minecraft:material_instances": {
 		  		"*": { "texture": "terracotta_slab_brown", "render_method": "opaque" }
 			}
 	  	},
 	  	"permutations": [
 			{
-		  		"condition": "q.block_state('minecraft:vertical_half') == 'bottom'",
+				"condition": "q.block_state('mkt:double_slab')",
 		  		"components": {
-					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 8, 16] } ],
-					"minecraft:selection_box": {  "origin": [-8, 0, -8], "size": [16, 8, 16] }
+					"minecraft:geometry": "minecraft:geometry.full_block",
+					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 16, 16] } ],
+					"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 16, 16] },
+					"minecraft:redstone_conductivity": { "redstone_conductor": true },
+					"minecraft:light_dampening": 15,
+					"minecraft:liquid_detection": {
+						"detection_rules": [ { "liquid_type": "water", "can_contain_liquid": false, "on_liquid_touches": "blocking" } ]
+					}
 		  		}
 			},
 			{
-		  		"condition": "q.block_state('minecraft:vertical_half') == 'top'",
+		  		"condition": "q.block_state('minecraft:vertical_half') == 'top' && !q.block_state('mkt:double_slab')",
 		  		"components": {
+					"minecraft:geometry": {
+						"identifier": "geometry.mkt.slab",
+						"culling": "mkt:slab_culling_upper",
+						"bone_visibility": {
+							"bottom_slab": false,
+							"top_slab": true
+						}
+					},
 					"minecraft:collision_box": [ { "origin": [-8, 8, -8], "size": [16, 8, 16] } ],
 					"minecraft:selection_box": { "origin": [-8, 8, -8], "size": [16, 8, 16] }
 		  		}

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.26.60",
+  "minecraft:item": {
+    "description": {
+      "identifier": "mkt:terracotta_slab_yellow",
+        "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 64,
+      "minecraft:block_placer": {
+        "block": "mkt:terracotta_slab_yellow",
+        "replace_block_item": true
+      },
+      "mkt:slab": {
+        "item" : "mkt:terracotta_slab_yellow",
+				"sound": "concrete"
+      }
+    }
+  }
+}
