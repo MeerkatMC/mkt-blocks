@@ -11,23 +11,17 @@
 				"minecraft:placement_direction": {
 					"enabled_states": ["minecraft:cardinal_direction"]
 				}
+			},
+			"states": {
+				"mkt:double_slab": [false, true]
 			}
 		},
 		"components": {
-			"minecraft:collision_box": [ { "origin": [-8, 0, 0], "size": [16, 16, 8] } ],
-			"minecraft:selection_box": {
-				"origin": [-8, 0, 0],
-				"size": [16, 16, 8]
+			"mkt:vslab": {
+				"item" : "mkt:concrete_lime_vertical_slab",
+				"sound": "concrete"
 			},
-			"minecraft:liquid_detection": {
-				"detection_rules": [
-					{ 
-						"can_contain_liquid": true,
-						"liquid_type": "water",
-						"on_liquid_touches": "blocking"
-					}
-				]
-			},
+			"minecraft:loot": "loot_tables/blocks/concrete/lime.vertical_slab.loot.json",
 			"minecraft:destructible_by_mining": {
 				"seconds_to_destroy": 1.0,
 				"item_specific_speeds": [
@@ -57,38 +51,86 @@
 				  }
 				]	
 			},
-			"minecraft:destructible_by_explosion": {
-				"explosion_resistance": 30
+			"minecraft:liquid_detection": {
+				"detection_rules": [
+					{ 
+						"can_contain_liquid": true,
+						"liquid_type": "water",
+						"on_liquid_touches": "blocking"
+					}
+				]
 			},
-			"minecraft:geometry": "geometry.mkt.vertical_slab",
-			"minecraft:material_instances": {
-				"*": {
-					"texture": "concrete_slab_lime",
-					"render_method": "opaque"
-				}
-			},
+			"minecraft:redstone_conductivity": { "redstone_conductor": false },
+			"minecraft:destructible_by_explosion": { "explosion_resistance": 30 },
 			"minecraft:movable": { "movement_type": "push_pull" },
 			"minecraft:chest_obstruction": { "obstruction_rule": "never" },
 			"minecraft:sound": { "sound": "concrete" },
+			"minecraft:map_color": "#32CD32",
 			"minecraft:light_dampening": 0,
-			"minecraft:map_color": "#32CD32"
+		    "minecraft:geometry": {
+		        "identifier": "geometry.mkt.vertical_slab"
+		    },
+			"minecraft:collision_box": [ { "origin": [-8, 0, 0], "size": [16, 16, 8] } ],
+			"minecraft:selection_box": { "origin": [-8, 0, 0], "size": [16, 16, 8] },
+			"minecraft:material_instances": {
+                "*": {
+                    "texture": "concrete_slab_lime",
+                    "render_method": "opaque"
+                }   
+			}
 		},
 		"permutations": [
 			{
-				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' ",
-				"components": { "minecraft:transformation": { "rotation": [0, 180, 0] } }
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'north' && !q.block_state('mkt:double_slab')",
+				"components": { 
+					"minecraft:transformation": { "rotation": [0, 180, 0] }
+				}
 			},
 			{
-				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' ",
-				"components": { "minecraft:transformation": { "rotation": [0, 0, 0] } }
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'south' && !q.block_state('mkt:double_slab')",
+				"components": { 
+					"minecraft:transformation": { "rotation": [0, 0, 0] }
+				}
 			},
 			{
-				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' ",
-				"components": { "minecraft:transformation": { "rotation": [0, 90, 0] } }
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'east' && !q.block_state('mkt:double_slab')",
+				"components": { 
+					"minecraft:transformation": { "rotation": [0, 90, 0] }
+				}
 			},
 			{
-				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' ",
-				"components": { "minecraft:transformation": { "rotation": [0, 270, 0] } }
+				"condition": "q.block_state('minecraft:cardinal_direction') == 'west' && !q.block_state('mkt:double_slab')",
+				"components": { 
+					"minecraft:transformation": { "rotation": [0, 270, 0] }
+				}
+			},
+			{
+				"condition": "q.block_state('mkt:double_slab') && (q.block_state('minecraft:cardinal_direction') == 'south' || q.block_state('minecraft:cardinal_direction') == 'north')",
+                "components": {
+					"minecraft:geometry": "minecraft:geometry.full_block",
+					"minecraft:transformation": { "rotation": [0, 90, 0] },
+					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 16, 16] } ],
+					"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 16, 16] },
+					"minecraft:redstone_conductivity": { "redstone_conductor": true },
+					"minecraft:light_dampening": 15,
+					"minecraft:liquid_detection": {
+						"detection_rules": [ { "liquid_type": "water", "can_contain_liquid": false, "on_liquid_touches": "blocking" } ]
+					}
+		  		}
+			},
+			{
+				"condition": "q.block_state('mkt:double_slab') && (q.block_state('minecraft:cardinal_direction') == 'east' || q.block_state('minecraft:cardinal_direction') == 'west')",
+                "components": {
+					"minecraft:geometry": "minecraft:geometry.full_block",
+					"minecraft:transformation": { "rotation": [0, 0, 0] },
+					"minecraft:collision_box": [ { "origin": [-8, 0, -8], "size": [16, 16, 16] } ],
+					"minecraft:selection_box": { "origin": [-8, 0, -8], "size": [16, 16, 16] },
+					"minecraft:redstone_conductivity": { "redstone_conductor": true },
+					"minecraft:light_dampening": 15,
+					"minecraft:liquid_detection": {
+						"detection_rules": [ { "liquid_type": "water", "can_contain_liquid": false, "on_liquid_touches": "blocking" } ]
+					}
+                }
 			}
 		]
 	}

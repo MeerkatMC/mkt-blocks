@@ -1,0 +1,13 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "mkt:spruce_stripped_log_slab"
+        }
+      ]
+    }
+  ]
+}

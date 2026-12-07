@@ -1,0 +1,15 @@
+{
+	"format_version": "1.21.130",
+	"minecraft:recipe_shapeless": {
+        "description": { "identifier": "mkt:pale_oak_log_vertical_slab" },
+        "tags": [ "stonecutter" ],
+        "ingredients": [
+            { "item": "minecraft:pale_oak_log" }
+        ],
+        "unlock": [
+            { "item": "minecraft:pale_oak_log" }
+        ],
+        "result": { "item": "mkt:pale_oak_log_vertical_slab", "count": 2 },
+        "priority": 10
+	}
+}
