@@ -70,6 +70,13 @@ tile.mkt:terracotta_slab_white.name=Terracotta Slab White
 item.mkt:terracotta_slab_white=Terracotta Slab White
 tile.mkt:terracotta_slab_yellow.name=Terracotta Slab Yellow
 item.mkt:terracotta_slab_yellow=Terracotta Slab Yellow
+tile.mkt:vertical_brick_slab.name=Brick Vertical Slab
+item.mkt:vertical_brick_slab=Brick Vertical Slab
+tile.mkt:vertical_stonebrick_slab.name=Stone Brick Vertical Slab
+item.mkt:vertical_stonebrick_slab=Stone Brick Vertical Slab
+tile.mkt:vertical_stonebrick_mossy_slab.name=Mossy Stone Brick Vertical Slab
+item.mkt:vertical_stonebrick_mossy_slab=Mossy Stone Brick Vertical Slab
+
 tile.mkt:acacia_log_slab.name=Acacia Log Slab
 item.mkt:acacia_log_slab=Acacia Log Slab
 tile.mkt:acacia_log_vertical_slab.name=Acacia Log Slab
@@ -188,11 +195,9 @@ tile.mkt:spruce_stripped_log_slab.name=Spruce Stripped Half Log
 tile.mkt:spruce_stripped_wood_slab.name=Spruce Stripped Wood Half Log
 tile.mkt:spruce_wood_slab.name=Spruce Wood Half Log
 
-tile.mkt:vertical_brick_slab.name=Brick Vertical Slab
+
 tile.mkt:vertical_calcite_slab.name=Calcite Vertical Slab
 tile.mkt:vertical_stone_slab.name=Stone Vertical Slab
-tile.mkt:vertical_stonebrick_slab.name=Stone Brick Vertical Slab
-tile.mkt:vertical_stonebrick_mossy_slab.name=Mossy Stone Brick Vertical Slab
 tile.mkt:vertical_gravel_slab.name=Gravel Vertical Slab
 tile.mkt:vertical_andersite_slab.name=Andesite Vertical Slab
 tile.mkt:vertical_andersite_polished_slab.name=Polished Anderite Vertical Slab
