@@ -1,0 +1,13 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "mkt:jungle_log_vertical_slab"
+        }
+      ]
+    }
+  ]
+}

@@ -134,6 +134,22 @@ tile.mkt:darkoak_wood_slab.name=Dark Oak Wood Slab
 item.mkt:darkoak_wood_slab=Dark Oak Wood Slab
 tile.mkt:darkoak_wood_vertical_slab.name=Dark Oak Wood Vertical Slab
 item.mkt:darkoak_wood_vertical_slab=Dark Oak Wood Vertical Slab
+tile.mkt:jungle_log_slab.name=Jungle Log Slab
+item.mkt:jungle_log_slab=Jungle Log Slab
+tile.mkt:jungle_log_vertical_slab.name=Jungle Log Vertical Slab
+item.mkt:jungle_log_vertical_slab=Jungle Log Vertical Slab
+tile.mkt:jungle_stripped_log_slab.name=Jungle Stripped Log Slab
+item.mkt:jungle_stripped_log_slab=Jungle Stripped Log Slab
+tile.mkt:jungle_stripped_log_vertical_slab.name=Jungle Stripped Log Vertical Slab
+item.mkt:jungle_stripped_log_vertical_slab=Jungle Stripped Log Vertical Slab
+tile.mkt:jungle_stripped_wood_slab.name=Jungle Stripped Wood Slab
+item.mkt:jungle_stripped_wood_slab=Jungle Stripped Wood Slab
+tile.mkt:jungle_stripped_wood_vertical_slab.name=Jungle Stripped Wood Vertical Slab
+item.mkt:jungle_stripped_wood_vertical_slab=Jungle Stripped Wood Vertical Slab
+tile.mkt:jungle_wood_slab.name=Jungle Wood Slab
+item.mkt:jungle_wood_slab=Jungle Wood Slab
+tile.mkt:jungle_wood_vertical_slab.name=Jungle Wood Vertical Slab
+item.mkt:jungle_wood_vertical_slab=Jungle Wood Vertical Slab
 
 tile.mkt:pale_oak_log_slab.name=Pale Oak Half Log
 tile.mkt:pale_oak_stripped_log_slab.name=Pale Oak Stripped Half Log
@@ -144,11 +160,6 @@ tile.mkt:poplar_log_slab.name=Poplar Half Log
 tile.mkt:poplar_stripped_log_slab.name=Poplar Stripped Half Log
 tile.mkt:poplar_stripped_wood_slab.name=Poplar Stripped Wood Half Log
 tile.mkt:poplar_wood_slab.name=Poplar Wood Half Log
-
-tile.mkt:jungle_log_slab.name=Jungle Half Log
-tile.mkt:jungle_stripped_log_slab.name=Jungle Stripped Half Log
-tile.mkt:jungle_stripped_wood_slab.name=Jungle Stripped Wood Half Log
-tile.mkt:jungle_wood_slab.name=Jungle Wood Half Log
 
 tile.mkt:mangrove_log_slab.name=Mangrove Half Log
 tile.mkt:mangrove_stripped_log_slab.name=Mangrove Stripped Half Log
