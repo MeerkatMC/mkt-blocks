@@ -118,11 +118,22 @@ tile.mkt:cherry_wood_slab.name=Cherry Wood Slab
 item.mkt:cherry_wood_slab=Cherry Wood Slab
 tile.mkt:cherry_wood_vertical_slab.name=Cherry Wood Vertical Slab
 item.mkt:cherry_wood_vertical_slab=Cherry Wood Vertical Slab
-
-tile.mkt:darkoak_log_slab.name=Dark Oak Half Log
-tile.mkt:darkoak_stripped_log_slab.name=Dark Oak Stripped Half Log
-tile.mkt:darkoak_stripped_wood_slab.name=Dark Oak Stripped Wood Half Log
-tile.mkt:darkoak_wood_slab.name=Dark Oak Wood Half Log
+tile.mkt:darkoak_log_slab.name=Dark Oak Log Slab
+item.mkt:darkoak_log_slab=Dark Oak Log Slab
+tile.mkt:darkoak_log_vertical_slab.name=Dark Oak Log Vertical Slab
+item.mkt:darkoak_log_vertical_slab=Dark Oak Log Vertical Slab
+tile.mkt:darkoak_stripped_log_slab.name=Dark Oak Stripped Log Slab
+item.mkt:darkoak_stripped_log_slab=Dark Oak Stripped Log Slab
+tile.mkt:darkoak_stripped_log_vertical_slab.name=Dark Oak Stripped Log Vertical Slab
+item.mkt:darkoak_stripped_log_vertical_slab=Dark Oak Stripped Log Vertical Slab
+tile.mkt:darkoak_stripped_wood_slab.name=Dark Oak Stripped Wood Slab
+item.mkt:darkoak_stripped_wood_slab=Dark Oak Stripped Wood Slab
+tile.mkt:darkoak_stripped_wood_vertical_slab.name=Dark Oak Stripped Wood Vertical Slab
+item.mkt:darkoak_stripped_wood_vertical_slab=Dark Oak Stripped Wood Vertical Slab
+tile.mkt:darkoak_wood_slab.name=Dark Oak Wood Slab
+item.mkt:darkoak_wood_slab=Dark Oak Wood Slab
+tile.mkt:darkoak_wood_vertical_slab.name=Dark Oak Wood Vertical Slab
+item.mkt:darkoak_wood_vertical_slab=Dark Oak Wood Vertical Slab
 
 tile.mkt:pale_oak_log_slab.name=Pale Oak Half Log
 tile.mkt:pale_oak_stripped_log_slab.name=Pale Oak Stripped Half Log
