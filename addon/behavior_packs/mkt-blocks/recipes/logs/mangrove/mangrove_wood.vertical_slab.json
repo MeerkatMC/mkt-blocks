@@ -1,0 +1,15 @@
+{
+	"format_version": "1.19.10",
+	"minecraft:recipe_shapeless": {
+        "description": { "identifier": "mkt:mangrove_wood_vertical_slab" },
+        "tags": [ "stonecutter" ],
+        "ingredients": [
+            { "item": "minecraft:mangrove_wood" }
+        ],
+        "unlock": [
+            { "item": "minecraft:mangrove_wood" }
+        ],
+        "result": { "item": "mkt:mangrove_wood_vertical_slab", "count": 2 },
+        "priority": 10
+	}
+}

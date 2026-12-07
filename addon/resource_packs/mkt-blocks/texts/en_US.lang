@@ -151,6 +151,23 @@ item.mkt:jungle_wood_slab=Jungle Wood Slab
 tile.mkt:jungle_wood_vertical_slab.name=Jungle Wood Vertical Slab
 item.mkt:jungle_wood_vertical_slab=Jungle Wood Vertical Slab
 
+tile.mkt:mangrove_log_slab.name=Mangrove Log Slab
+item.mkt:mangrove_log_slab=Mangrove Log Slab
+tile.mkt:mangrove_log_vertical_slab.name=Mangrove Log Vertical Slab
+item.mkt:mangrove_log_vertical_slab=Mangrove Log Vertical Slab
+tile.mkt:mangrove_stripped_log_slab.name=Mangrove Stripped Log Slab
+item.mkt:mangrove_stripped_log_slab=Mangrove Stripped Log Slab
+tile.mkt:mangrove_stripped_log_vertical_slab.name=Mangrove Stripped Log Vertical Slab
+item.mkt:mangrove_stripped_log_vertical_slab=Mangrove Stripped Log Vertical Slab
+tile.mkt:mangrove_stripped_wood_slab.name=Mangrove Stripped Wood Slab
+item.mkt:mangrove_stripped_wood_slab=Mangrove Stripped Wood Slab
+tile.mkt:mangrove_stripped_wood_vertical_slab.name=Mangrove Stripped Wood Vertical Slab
+item.mkt:mangrove_stripped_wood_vertical_slab=Mangrove Stripped Wood Vertical Slab
+tile.mkt:mangrove_wood_slab.name=Mangrove Wood Slab
+item.mkt:mangrove_wood_slab=Mangrove Wood Slab
+tile.mkt:mangrove_wood_vertical_slab.name=Mangrove Wood Vertical Slab
+item.mkt:mangrove_wood_vertical_slab=Mangrove Wood Vertical Slab
+
 tile.mkt:pale_oak_log_slab.name=Pale Oak Half Log
 tile.mkt:pale_oak_stripped_log_slab.name=Pale Oak Stripped Half Log
 tile.mkt:pale_oak_stripped_wood_slab.name=Pale Oak Stripped Wood Half Log
@@ -160,11 +177,6 @@ tile.mkt:poplar_log_slab.name=Poplar Half Log
 tile.mkt:poplar_stripped_log_slab.name=Poplar Stripped Half Log
 tile.mkt:poplar_stripped_wood_slab.name=Poplar Stripped Wood Half Log
 tile.mkt:poplar_wood_slab.name=Poplar Wood Half Log
-
-tile.mkt:mangrove_log_slab.name=Mangrove Half Log
-tile.mkt:mangrove_stripped_log_slab.name=Mangrove Stripped Half Log
-tile.mkt:mangrove_stripped_wood_slab.name=Mangrove Stripped Wood Half Log
-tile.mkt:mangrove_wood_slab.name=Mangrove Wood Half Log
 
 tile.mkt:oak_log_slab.name=Oak Half Log
 tile.mkt:oak_stripped_log_slab.name=Oak Stripped Half Log
