@@ -3,8 +3,8 @@
 	"header": {
 		"name": "More Slabs Addon Pack: Blocks BP",
 		"description": "More Slabs Addon Pack: Blocks (v1.4.0)",
-		"uuid": "98a5c9ad-ba72-4d38-a7cf-a1cefe412e57",
-		"version": [1, 4, 0],
+		"uuid": "c412e390-f63b-4d16-a853-71386f20f885",
+		"version": [1, 4, 1],
 		"min_engine_version": [1, 26, 60]
 	},
 	"metadata": {
@@ -21,7 +21,7 @@
 			"description": "Script resources",
 			"language": "javascript",
 			"type": "script",
-			"uuid": "f052a89c-75ff-45e8-b38f-2517c9b1455b",
+			"uuid": "08d10289-7d79-4cc1-9a02-643941168600",
 			"version": [1, 4, 0],
 			"entry": "scripts/main.js"
 		}
