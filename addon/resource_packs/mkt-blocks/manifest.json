@@ -2,9 +2,9 @@
 	"format_version": 2,
 	"header": {
 		"name": "More Slabs Addon Pack: Blocks RP",
-		"description": "More Slabs Addon Pack: Blocks (v1.4.0)",
-		"uuid": "2ea4deda-1136-44b5-90f7-c03de4f60b45",
-		"version": [1, 4, 0],
+		"description": "More Slabs Addon Pack: Blocks (v1.4.2)",
+		"uuid": "19e960ed-17a8-4af6-8607-eaad71348a01",
+		"version": [1, 4, 2],
 		"min_engine_version": [1, 26, 60]
 	},
 	"metadata": {
@@ -14,8 +14,8 @@
 		{
 			"description": "More Slabs Addon Pack: Blocks RP",
 			"type": "resources",
-			"uuid": "ed5d959a-1324-4e10-b8fc-cf047fa29002",
-			"version": [1, 4, 0]
+			"uuid": "3736bc0b-f36f-4ee9-860c-5feb5fdbef2b",
+			"version": [1, 4, 2]
 		}
 	],
 	"capabilities": [ "pbr" ]
